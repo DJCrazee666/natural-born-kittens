@@ -181,3 +181,5 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 .reader-controls button:disabled{background:#5a4a52;color:#d8c9d1;box-shadow:none;cursor:default}
 .reader-controls #full{background:#f27ba7;color:#171318}
 .comic-page{cursor:pointer}
+.reader-toolbar select{color-scheme:dark;background-color:#171318!important;color:#fff!important;-webkit-text-fill-color:#fff}
+.reader-toolbar select option{background:#171318;color:#fff}
