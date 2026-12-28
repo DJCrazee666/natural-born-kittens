@@ -150,3 +150,7 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 .feature-art img{margin:0 auto 4px!important;border-radius:10px!important}
 .gallery-tile .art{padding-bottom:16px}
 .gallery-tile .art img[src*="home-full"]{margin-bottom:2px!important;border-radius:10px!important}
+
+/* Home feature: scooter cutout on black, no frame */
+.feature-art.scooter-bare{background:transparent!important;border:none;box-shadow:none;padding:6px!important}
+.feature-art.scooter-bare img{max-width:92%!important;border-radius:0!important}
