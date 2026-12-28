@@ -146,3 +146,7 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 .feature-art{padding:18px!important;background:var(--red)!important;display:grid!important;place-items:center}
 .feature-art img{width:auto!important;max-width:88%!important;height:auto!important;border-radius:10px!important;margin:0 auto}
 .gallery-tile .art img[src*="home-full"]{width:88%!important;margin:14px auto!important;border-radius:10px!important}
+.feature-art{padding:22px 18px!important;align-content:center}
+.feature-art img{margin:0 auto 4px!important;border-radius:10px!important}
+.gallery-tile .art{padding-bottom:16px}
+.gallery-tile .art img[src*="home-full"]{margin-bottom:2px!important;border-radius:10px!important}
