@@ -71,3 +71,6 @@ body{background:#000}
 .hero,.page-hero{border-radius:0 0 22px 22px;margin-top:0}
 .navlinks a.active{background:white;color:var(--red)}
 .kicker{letter-spacing:2px}
+
+/* Kill justified stretching in headings/brand */
+h1,h2,h3,.brand,.page-title{text-align:left!important;text-justify:auto}
