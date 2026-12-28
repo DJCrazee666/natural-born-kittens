@@ -187,3 +187,4 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 
 /* Title gradient restored, dark scheme declared */
 .brand>span:last-child{background:linear-gradient(180deg,#fff 30%,#ffd7e6 65%,#f27ba7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;text-shadow:none;filter:drop-shadow(2px 2px 0 #171318) drop-shadow(4px 4px 0 rgba(0,0,0,.35))}
+.brand>span:last-child{padding-right:.18em;margin-right:-.18em;overflow:visible}
