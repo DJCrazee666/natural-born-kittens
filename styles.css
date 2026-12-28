@@ -85,3 +85,5 @@ h2,h3{word-spacing:normal}
 .brand,.page-hero h1,.hero h1{font-family:Bangers,'Arial Black',sans-serif;word-spacing:normal;letter-spacing:1px}
 .brand{font-size:30px;line-height:.95}
 .page-hero h1,.hero h1{font-size:clamp(44px,11vw,84px);line-height:.95;text-shadow:4px 4px 0 #00000066}
+.redacted{background:white;color:white;padding:0 6px}
+.redacted-dark{background:black;color:black;padding:0 6px}
