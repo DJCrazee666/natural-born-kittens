@@ -141,3 +141,8 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 .card .art:has(img[src*="home-full"]){background:var(--red);display:grid;place-items:center}
 .gallery-tile .art img[src*="home-full"],.art img[src*="home-full"]{width:88%;margin:14px auto;border-radius:10px;display:block}
 .art:has(img[src*="home-full"]){background:var(--red);display:grid;place-items:center}
+
+/* Every scooter instance: smaller image, red frame all around */
+.feature-art{padding:18px!important;background:var(--red)!important;display:grid!important;place-items:center}
+.feature-art img{width:auto!important;max-width:88%!important;height:auto!important;border-radius:10px!important;margin:0 auto}
+.gallery-tile .art img[src*="home-full"]{width:88%!important;margin:14px auto!important;border-radius:10px!important}
