@@ -20,3 +20,12 @@ body{background:#0d0a0e;background-image:radial-gradient(#ffffff14 1px,transpare
 .notice{background:#1d1620;border:2px dashed var(--gold);color:#f2d8a7}
 .footer{border-top:3px solid var(--red)}
 .reader-stage{background:#000}
+
+/* Header + hero: explicit classic black/red so it reads the same in every browser */
+.header{background:#0d0a0e;border-bottom:3px solid var(--red);color:#fffaf1}
+.brand{color:#fffaf1}.navlinks a{color:#fffaf1}
+.navlinks .nav-cta{background:var(--red);border-color:#fffaf1;color:white}
+.page-hero{background:linear-gradient(120deg,#e34c38,#8f1f12);color:#fff9ed;border-bottom:3px solid #0d0a0e}
+.page-hero h1{color:#fff9ed;text-shadow:4px 4px 0 #0d0a0e}
+.page-hero .crumb,.page-hero .crumb a{color:#ffd9a8}
+.page-hero p{color:#ffe9d6}
