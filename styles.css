@@ -167,3 +167,6 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 @keyframes nbk-wiggle{0%,88%,100%{transform:rotate(-9deg)}92%{transform:rotate(-3deg) scale(1.06)}96%{transform:rotate(-13deg)}}
 .hero h1,.page-hero h1{text-shadow:3px 3px 0 #8f0f18,6px 6px 0 #171318,10px 10px 18px rgba(0,0,0,.45);transform:rotate(-1deg)}
 @media(max-width:520px){.brand-mark{width:54px;height:54px;font-size:29px}.brand>span:last-child{font-size:32px}}
+
+/* Title solid white-pink, dark-mode proof */
+.brand>span:last-child{background:none;-webkit-text-fill-color:#fff;color:#fff;text-shadow:2px 2px 0 #f27ba7,4px 4px 0 #171318,7px 7px 12px rgba(0,0,0,.45);filter:none}
