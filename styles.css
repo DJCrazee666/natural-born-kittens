@@ -133,3 +133,9 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 .feature-art img{width:100%;height:auto;display:block;border-radius:16px}
 .art{overflow:hidden}
 .art img{width:100%;height:auto;display:block}
+
+/* Scooter image smaller, whole picture inside red frame */
+.feature-art{padding:18px;background:var(--red);display:grid;place-items:center}
+.feature-art img{width:auto;max-width:88%;max-height:420px;height:auto;border-radius:10px}
+.card .art img[src*="home-full"]{width:88%;margin:14px auto;border-radius:10px}
+.card .art:has(img[src*="home-full"]){background:var(--red);display:grid;place-items:center}
