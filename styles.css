@@ -111,3 +111,7 @@ h2,h3{word-spacing:normal}
 .feature-art img{border-radius:16px;height:auto;object-fit:contain}
 .gallery-tile .art{border-radius:14px 14px 0 0;overflow:hidden}
 .gallery-tile .art img{border-radius:14px 14px 0 0;height:auto;object-fit:contain}
+
+/* Art frames fit the image exactly — full picture, rounded corners */
+.art{min-height:0;display:block}
+.art img{width:100%;display:block}
