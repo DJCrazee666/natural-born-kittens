@@ -39,3 +39,27 @@ img{max-width:100%;height:auto}
 .feature-art img{width:100%;height:100%;object-fit:cover;display:block}
 .section,.page-content{background:transparent}
 @media(max-width:780px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* Classic NBK identity, modernised: bright red rounded panels on black,
+   pink pill buttons, typewriter labels — straight from Larry's original */
+:root{--red:#e81e26;--pink:#f27ba7}
+body{background:#000}
+.header{background:var(--red);border:none;border-radius:0 0 22px 22px;color:white}
+.brand{color:white;font-family:'Courier New',monospace;letter-spacing:1px}
+.navlinks a{color:white;border:2px solid #ffffffcc;padding:4px 10px;font-family:'Courier New',monospace}
+.navlinks a.active{background:white;color:var(--red)}
+.navlinks .nav-cta{background:var(--pink);border-color:white;color:white;border-radius:999px}
+.hero,.page-hero{background:var(--red);border-radius:22px}
+.page-hero h1,.hero h1{font-family:'Courier New',monospace;letter-spacing:2px;text-shadow:none}
+.kicker{font-family:'Courier New',monospace;color:#ffd3e2;letter-spacing:3px}
+.btn{border-radius:999px;background:var(--pink);border:2px solid white;color:white;box-shadow:0 4px 0 #00000055}
+.btn.secondary{background:#000;color:white}
+.card{background:#c40f18;border:2px solid #ff5a5a;color:white;border-radius:16px}
+.card h3,.card p{color:white}
+.card .tag{background:#000;color:#ffd3e2}
+.notice{background:#000;border:2px solid var(--pink);color:#ffd3e2;border-radius:14px}
+.footer{background:var(--red);border-radius:22px 22px 0 0;color:white}
+.footer a{color:#ffd3e2}
+.stat{background:#c40f18;border:2px solid #ff5a5a;color:white;border-radius:14px}
+.link-row{background:#c40f18;border:2px solid #ff5a5a;color:white;border-radius:14px}
+.link-row span{color:#ffd3e2}
