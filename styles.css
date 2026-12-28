@@ -93,3 +93,8 @@ h2,h3{word-spacing:normal}
 .page-hero,.hero{margin:0 14px}
 @media(max-width:780px){.header{margin:10px 10px 0}.page-hero,.hero{margin:0 10px}}
 .navlinks a.active{background:var(--pink);color:white}
+
+/* Let artwork pop out of its frame like the original scooter */
+.card .art,.feature-art{overflow:visible}
+.card .art img,.feature-art img{position:relative;z-index:2}
+.card{overflow:visible}
