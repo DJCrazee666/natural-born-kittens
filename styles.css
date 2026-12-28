@@ -103,3 +103,11 @@ h2,h3{word-spacing:normal}
 /* Scooter breaks its frame: image overlaps the card body below */
 .card .art img[src*="home-full"],.feature-art img[src*="home-full"]{margin-bottom:-34px}
 .card .art:has(img[src*="home-full"]){margin-bottom:10px}
+
+/* Rounded image corners matching cards; no boxy crop */
+.card .art{border-radius:14px 14px 0 0;overflow:hidden}
+.card .art img{border-radius:14px 14px 0 0;height:auto;object-fit:contain;margin-bottom:0}
+.feature-art{border-radius:16px;overflow:hidden}
+.feature-art img{border-radius:16px;height:auto;object-fit:contain}
+.gallery-tile .art{border-radius:14px 14px 0 0;overflow:hidden}
+.gallery-tile .art img{border-radius:14px 14px 0 0;height:auto;object-fit:contain}
