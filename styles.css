@@ -74,3 +74,5 @@ body{background:#000}
 
 /* Kill justified stretching in headings/brand */
 h1,h2,h3,.brand,.page-title{text-align:left!important;text-justify:auto}
+h1,h2,.brand{word-spacing:-.3em}
+.brand{font-size:24px;justify-content:flex-start}
