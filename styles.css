@@ -117,3 +117,9 @@ h2,h3{word-spacing:normal}
 .art img{width:100%;display:block}
 .art,.feature-art{background:var(--red)}
 .card{overflow:hidden}
+
+/* True pop-out: transparent wheel overlay breaks the frame */
+.art,.feature-art{position:relative;overflow:visible}
+.art img,.feature-art img{border-radius:14px 14px 0 0}
+img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border-radius:0;pointer-events:none;z-index:3}
+.card{overflow:visible}
