@@ -99,3 +99,7 @@ h2,h3{word-spacing:normal}
 .card .art img,.feature-art img{position:relative;z-index:2}
 .card{overflow:visible}
 .card .art img[src*="home-pop"],.feature-art img[src*="home-pop"]{margin:-18px 0 -28px}
+
+/* Scooter breaks its frame: image overlaps the card body below */
+.card .art img[src*="home-full"],.feature-art img[src*="home-full"]{margin-bottom:-34px}
+.card .art:has(img[src*="home-full"]){margin-bottom:10px}
