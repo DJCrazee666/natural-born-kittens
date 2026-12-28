@@ -127,3 +127,9 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 
 /* Wheel overlay aligned to its source: same width, top-aligned */
 .art img.wheel-pop,.feature-art img.wheel-pop{position:absolute!important;left:0;top:0;bottom:auto;width:100%;height:auto;z-index:3;pointer-events:none}
+
+/* Scooter image fits its box entirely, every instance */
+.feature-art{padding:0;min-height:0;display:block;overflow:hidden;border-radius:16px}
+.feature-art img{width:100%;height:auto;display:block;border-radius:16px}
+.art{overflow:hidden}
+.art img{width:100%;height:auto;display:block}
