@@ -154,3 +154,7 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 /* Home feature: scooter cutout on black, no frame */
 .feature-art.scooter-bare{background:transparent!important;border:none;box-shadow:none;padding:6px!important}
 .feature-art.scooter-bare img{max-width:92%!important;border-radius:0!important}
+
+/* Feature image: no red background/frame, image on black */
+.feature-art.scooter-bare{background:transparent!important;border:none!important;box-shadow:none!important;padding:0!important}
+.feature-art.scooter-bare img{max-width:100%!important;border-radius:18px}
