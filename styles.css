@@ -80,3 +80,8 @@ h1,h2,.brand{word-spacing:-.3em}
 /* Word-spacing squeeze only for typewriter headings, never Bangers */
 h2,h3{word-spacing:normal}
 .page-hero h1,.hero h1,.brand{word-spacing:-.25em}
+
+/* Bangers for the big titles — eye-catching comic masthead */
+.brand,.page-hero h1,.hero h1{font-family:Bangers,'Arial Black',sans-serif;word-spacing:normal;letter-spacing:1px}
+.brand{font-size:30px;line-height:.95}
+.page-hero h1,.hero h1{font-size:clamp(44px,11vw,84px);line-height:.95;text-shadow:4px 4px 0 #00000066}
