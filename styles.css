@@ -115,3 +115,5 @@ h2,h3{word-spacing:normal}
 /* Art frames fit the image exactly — full picture, rounded corners */
 .art{min-height:0;display:block}
 .art img{width:100%;display:block}
+.art,.feature-art{background:var(--red)}
+.card{overflow:hidden}
