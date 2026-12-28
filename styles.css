@@ -170,3 +170,14 @@ img.wheel-pop{position:absolute;left:0;bottom:-12%;width:100%;height:auto;border
 
 /* Title solid white-pink, dark-mode proof */
 .brand>span:last-child{background:none;-webkit-text-fill-color:#fff;color:#fff;text-shadow:2px 2px 0 #f27ba7,4px 4px 0 #171318,7px 7px 12px rgba(0,0,0,.45);filter:none}
+
+/* Reader polish */
+.reader-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.reader-toolbar label{color:#fff;font-family:'Courier Prime',monospace;font-weight:700;display:flex;gap:8px;align-items:center}
+.reader-toolbar select{background:#171318;color:#fff;border:2px solid #f27ba7;border-radius:999px;padding:10px 14px;font:inherit;max-width:72vw}
+.reader-toolbar .btn.light{background:#f27ba7;color:#171318;border:2px solid #171318}
+.reader-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center}
+.reader-controls button{background:#e81e26;color:#fff;border:2px solid #171318;border-radius:999px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 4px 0 #171318}
+.reader-controls button:disabled{background:#5a4a52;color:#d8c9d1;box-shadow:none;cursor:default}
+.reader-controls #full{background:#f27ba7;color:#171318}
+.comic-page{cursor:pointer}
