@@ -76,3 +76,7 @@ body{background:#000}
 h1,h2,h3,.brand,.page-title{text-align:left!important;text-justify:auto}
 h1,h2,.brand{word-spacing:-.3em}
 .brand{font-size:24px;justify-content:flex-start}
+
+/* Word-spacing squeeze only for typewriter headings, never Bangers */
+h2,h3{word-spacing:normal}
+.page-hero h1,.hero h1,.brand{word-spacing:-.25em}
