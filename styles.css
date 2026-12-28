@@ -92,3 +92,4 @@ h2,h3{word-spacing:normal}
 .header{margin:14px 14px 0;border-radius:22px 22px 0 0;padding-top:18px}
 .page-hero,.hero{margin:0 14px}
 @media(max-width:780px){.header{margin:10px 10px 0}.page-hero,.hero{margin:0 10px}}
+.navlinks a.active{background:var(--pink);color:white}
